@@ -4,7 +4,7 @@ WORKDIR /go/src/github.com/hiboma/reacjion/
 COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -trimpath -o reacjion .
 
-FROM alpine:3.24.3@sha256:be2656061b536c1883c4034790e21d0a09c5aaaf51968b89368a3c0371ea2c9a
+FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 # The pinned Alpine image already includes ca-certificates-bundle.
 RUN test -s /etc/ssl/certs/ca-certificates.crt \
  && adduser -D -H -u 10001 app
